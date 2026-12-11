@@ -1,0 +1,16 @@
+.contact-wrap { display: grid; grid-template-columns: 1fr 1.3fr; gap: 30px; }
+.info { background: var(--blush); padding: 30px; border-radius: 20px; animation: fadeUp .8s ease; }
+.info h2 { color: var(--rose-dark); margin-bottom: 12px; }
+.info p { margin-bottom: 12px; }
+form { background: #fff; padding: 30px; border-radius: 20px; box-shadow: 0 8px 24px rgba(0, 0, 0, .1); animation: fadeUp 1s ease; }
+label { display: block; font-weight: 600; margin: 12px 0 4px; }
+input, textarea { width: 100%; padding: 12px 14px; border: 2px solid var(--blush); border-radius: 12px; font-size: 1rem; font-family: inherit; outline: none; transition: border-color .3s, box-shadow .3s; }
+input:focus, textarea:focus { border-color: var(--rose); box-shadow: 0 0 0 4px rgba(214, 51, 108, .15); }
+input.error, textarea.error { border-color: #d9534f; animation: shake .4s; }
+@keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+form .btn { margin-top: 16px; width: 100%; }
+#counter { float: right; font-weight: normal; color: #888; }
+.msg { padding: 10px 14px; border-radius: 10px; margin-bottom: 10px; }
+.good { background: #e6f7ec; color: #1e7b3c; }
+.bad { background: #fdeaea; color: #b02a2a; }
+@media (max-width: 800px) { .contact-wrap { grid-template-columns: 1fr; } }

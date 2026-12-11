@@ -1,0 +1,20 @@
+.toc { background: #fff; padding: 14px 20px; border-radius: 14px; display: flex; gap: 16px; flex-wrap: wrap; align-items: center; justify-content: center; margin-bottom: 30px; box-shadow: 0 4px 16px rgba(0, 0, 0, .08); }
+.toc a { padding: 4px 14px; border-radius: 16px; background: var(--blush); font-weight: 600; transition: background .3s, color .3s, transform .3s; }
+.toc a:hover { background: var(--rose); color: #fff; transform: translateY(-2px); }
+.block { margin-bottom: 40px; scroll-margin-top: 90px; animation: fadeUp .8s ease both; }
+.block h2 { color: var(--rose-dark); margin-bottom: 14px; border-bottom: 3px solid var(--blush); padding-bottom: 6px; }
+.block.flash { animation: flash 1.2s ease; }
+@keyframes flash { 0%, 100% { background: transparent; } 40% { background: var(--blush); } }
+.acc { margin-bottom: 10px; }
+.acc-btn { width: 100%; text-align: left; background: #fff; border: 2px solid var(--blush); padding: 14px 18px; font-size: 1.05rem; border-radius: 12px; cursor: pointer; font-weight: 600; transition: background .3s, border-color .3s; }
+.acc-btn:hover, .acc-btn.open { background: var(--blush); border-color: var(--rose); }
+.acc-btn::after { content: '+'; float: right; font-size: 1.3rem; transition: transform .3s; }
+.acc-btn.open::after { content: '\2212'; }
+.acc-body { max-height: 0; overflow: hidden; transition: max-height .4s ease; padding: 0 18px; }
+.acc-body.open { padding: 12px 18px; }
+.routine { width: 100%; border-collapse: collapse; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 16px rgba(0, 0, 0, .08); }
+.routine th { background: var(--rose); color: #fff; padding: 12px; }
+.routine td { padding: 12px; text-align: center; border-bottom: 1px solid var(--blush); }
+.routine tbody tr:nth-child(even) { background: var(--cream); }
+.routine tbody tr:hover { background: var(--blush); }
+.center { text-align: center; }
